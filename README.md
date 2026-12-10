@@ -2,7 +2,7 @@
 
 💻 Software Engineer | 🤖 AI & LLMs | ✨ Full-Stack Development
 
-Welcome to my little corner of GitHub! I'm a software engineer who enjoys turning ideas into useful products, solving problems, and figuring out how to make software work better for the people using it. Lately, I've been interested in how LLMs and AI agents can move beyond generating answers to actually helping people get things done.
+Welcome to my GitHub! I'm a software engineer who enjoys turning ideas into useful products, solving problems, and figuring out how to make software work better for the people using it. Lately, I've been interested in how LLMs and AI agents can move beyond generating answers to actually helping people get things done.
 
 ### 🚀 What I'm into
 
@@ -22,7 +22,7 @@ Welcome to my little corner of GitHub! I'm a software engineer who enjoys turnin
 
 ### 🔭 What I'm building and exploring
 
-I enjoy projects that combine practical engineering with a little experimentation—from AI-powered tools to full-stack applications that solve everyday problems. You'll find some of that exploration here as I keep building, learning, and sharing along the way.
+I enjoy working on projects that have practical engineering with a AI-powered tools to full-stack applications that solve everyday problems. You'll find some of that exploration here as I keep building, learning, and sharing along the way.
 
 ### 🤝 Let's connect!
 
